@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Bailasan\\source\\repos\\Championship V2.0\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{65C974FA-8327-DF98-DE49-05D2CE0344E1}|Championship.csproj|c:\\users\\bailasan\\source\\repos\\championship v2.0\\resultsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65C974FA-8327-DF98-DE49-05D2CE0344E1}|Championship.csproj|solutionrelative:resultsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65C974FA-8327-DF98-DE49-05D2CE0344E1}|Championship.csproj|C:\\Users\\Bailasan\\source\\repos\\Championship V2.0\\resultsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{65C974FA-8327-DF98-DE49-05D2CE0344E1}|Championship.csproj|solutionrelative:resultsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65C974FA-8327-DF98-DE49-05D2CE0344E1}|Championship.csproj|C:\\Users\\Bailasan\\source\\repos\\Championship V2.0\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{65C974FA-8327-DF98-DE49-05D2CE0344E1}|Championship.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 124,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ResultsForm.cs",
+              "DocumentMoniker": "C:\\Users\\Bailasan\\source\\repos\\Championship V2.0\\ResultsForm.cs",
+              "RelativeDocumentMoniker": "ResultsForm.cs",
+              "ToolTip": "C:\\Users\\Bailasan\\source\\repos\\Championship V2.0\\ResultsForm.cs",
+              "RelativeToolTip": "ResultsForm.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAAAHoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T22:58:41.543Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ResultsForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Bailasan\\source\\repos\\Championship V2.0\\ResultsForm.cs",
+              "RelativeDocumentMoniker": "ResultsForm.cs",
+              "ToolTip": "C:\\Users\\Bailasan\\source\\repos\\Championship V2.0\\ResultsForm.cs [Design]",
+              "RelativeToolTip": "ResultsForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T22:58:39.508Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Bailasan\\source\\repos\\Championship V2.0\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "C:\\Users\\Bailasan\\source\\repos\\Championship V2.0\\MainForm.cs [Design]",
+              "RelativeToolTip": "MainForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T22:30:03.531Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 125,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
